@@ -1,0 +1,15 @@
+Project Description
+===================
+
+This project provides a full training pipeline for sentiment analysis using
+the Stanford Sentiment Treebank dataset.
+
+Main components:
+- DatasetManager: prepares dataset, vocabulary, and iterators
+- ModelFactory: constructs RNN, LSTM, or Attention models
+- Training engine with accuracy/loss tracking and best-model saving
+- Plotting utilities for experiment visualization
+
+Usage:
+Modify the variables in the `if __name__ == "__main__":` section to select
+model type, dimensions, learning rate, and number of epochs.

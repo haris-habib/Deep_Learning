@@ -1,0 +1,4 @@
+torch
+torchtext==0.6.0
+matplotlib
+typing-extensions
